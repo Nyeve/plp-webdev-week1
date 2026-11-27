@@ -2,6 +2,14 @@
 
 A beginner web-development exercise for practicing a complete HTML document and preparing work for version control.
 
+## Live page
+
+View the published page on [GitHub Pages](https://nyeve.github.io/plp-webdev-week1/).
+
+## My First Page
+
+My first page introduces me as a software development student at Power Learn Project. It shares a little about my interests, skills, and ways to connect with me.
+
 ## Exercise objectives
 
 - Build a valid HTML document from scratch.
